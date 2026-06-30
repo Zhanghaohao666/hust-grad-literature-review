@@ -1,0 +1,22 @@
+# LaTeX build artifacts / LaTeX 编译中间产物
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.xdv
+
+# Output PDF / 输出 PDF
+*.pdf
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+

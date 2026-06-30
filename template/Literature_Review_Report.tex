@@ -1,0 +1,118 @@
+\documentclass[supercite]{Literature_Review_Report}
+
+%% ======================== 填写基本信息 ========================
+%% 只需修改花括号 {} 内的内容，不要改动命令名本身。
+\title{XXX（题目）}
+\stunum{}
+\author{}
+\major{}
+\instructor{}
+\school{}
+\organization{华中科技大学研究生院制}
+\date{年\quad 月\quad 日}
+%% =============================================================
+
+\usepackage{amsmath}
+\usepackage{amsthm}
+\usepackage{bm}
+\usepackage{xcolor}
+\usepackage{algorithm, multirow}
+\usepackage{algpseudocode}
+\usepackage{subcaption}
+\usepackage{tikz}
+\usepackage{tikzscale}
+\usepackage{pgfplots}
+
+\usetikzlibrary{positioning,arrows.meta,shapes.geometric,calc,fit,backgrounds}
+\pgfplotsset{compat=1.16}
+
+\definecolor{ReviewBlue}{RGB}{38,91,180}
+
+\newcommand{\reviewnote}[1]{%
+	\par\noindent{\songti\zihao{5}\color{ReviewBlue}#1}\par
+}
+
+\newcommand{\reviewitem}[1]{%
+	\par\noindent{\songti\zihao{5}\color{ReviewBlue}#1}\par
+}
+
+\newcommand{\rfig}[1]{\autoref{fig:#1}}
+\newcommand{\ralg}[1]{\autoref{alg:#1}}
+\newcommand{\reqn}[1]{\autoref{eqn:#1}}
+\newcommand{\rtbl}[1]{\autoref{tbl:#1}}
+
+\algnewcommand\algorithmicinput{\textbf{输入:}}
+\algnewcommand\Input{\item[\algorithmicinput]}
+\algnewcommand\algorithmicoutput{\textbf{输出:}}
+\algnewcommand\Output{\item[\algorithmicoutput]}
+
+\theoremstyle{definition}
+\newtheorem{alg}{算法}[section]
+\def\algautorefname~#1\null{算法~#1~\null}
+\def\figureautorefname~#1\null{图~#1~\null}
+\def\tableautorefname~#1\null{表~#1~\null}
+
+\begin{document}
+
+\maketitle
+
+\thispagestyle{empty}
+\statement
+
+\clearpage
+\pagenumbering{arabic}
+\setcounter{page}{1}
+
+\reviewnote{说明：蓝色的说明文字可以删除。}
+\reviewitem{1、文献综述报告必须对相关领域已取得的成果进行归纳总结，结合学位论文选题对相关领域未来的发展和研究提出自己的观点。}
+\reviewitem{2、紧密结合学位论文选题，阅读相关领域国内外文献，按照综述性论文的要求和格式撰写文献综述报告，应包括：文献综述名称、摘要和关键词；阅读文献概述；国内外相关领域、方向的基本研究现状和发展趋势；结论；参考文献。}
+
+\vspace{0.8em}
+\reportbodytitle
+
+\noindent\textbf{摘要：}\textcolor{ReviewBlue}{XXXXX（建议不超过 500 字）}
+
+\vspace{0.6em}
+\noindent\textbf{关键词：}\textcolor{ReviewBlue}{XXX，XXX，XXX}
+
+\section*{一、阅读文献概述}
+
+\reviewnote{此处写阅读文献的情况，包括阅读了哪些研究方向的文献，文献数量，文献类型，精读文献篇数，泛读文献篇数等。}
+
+\reviewnote{譬如：本人学位论文选题为昂贵多目标优化，已阅读单目标优化、多目标优化、昂贵多目标优化方向的文献共计 30 篇，其中指导性论文（tutorial paper）3 篇，综述论文 5 篇。阅读单目标优化和多目标优化论文 13 篇，学习了基本概念和经典算法。精读昂贵多目标优化论文 7 篇，对经典算法进行了复现；泛读昂贵多目标优化论文 10 篇，初步了解了昂贵多目标优化的前沿和热点。}
+
+在此处撰写本人围绕学位论文选题开展文献阅读的总体情况。建议说明检索数据库、关键词组合、文献筛选标准、重点阅读方向和已形成的初步认识。
+
+\section*{二、国内外研究现状和发展趋势}
+
+\reviewnote{国内外相关领域、方向的基本研究现状和发展趋势，包括主要研究的若干分支，各分支的理论、方法研究以及实践现状，关键问题已解决的程度与尚待解决的难点，未来发展的趋势等。对于专业硕士和工程博士，也可以在此处写企业调研情况。}
+
+在此处对相关领域已有研究进行归纳和评价。撰写时可按研究脉络、方法类别、应用场景或关键问题划分小节，避免仅按文献逐篇罗列。
+
+\subsection*{（一）研究方向一}
+
+概述该方向的代表性工作、主要方法、优势与不足，并结合文献引用说明。
+
+\subsection*{（二）研究方向二}
+
+概述该方向的研究进展、典型应用和发展趋势，指出与本人选题的联系。
+
+\section*{三、结论}
+
+\reviewnote{研究发现，探讨或提出解决问题的可能途径等。}
+
+在此处总结文献综述得到的主要认识，凝练当前研究中的不足、争议或开放问题，并说明后续学位论文研究可切入的方向。
+
+\section*{四、参考文献}
+
+\reviewnote{按学术论文规范列出参考文献，参考文献要在正文中引用。参考文献条目写在配套 bib 文件中，正文使用引用命令调用。}
+
+\nocite{*} %% 列出 bib 中全部文献；若只列被引用的，删除此行。
+\bibliography{Literature_Review_Report}
+
+\clearpage
+\thispagestyle{empty}
+\scoring
+
+\end{document}
+
